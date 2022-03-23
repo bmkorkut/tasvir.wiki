@@ -4,8 +4,8 @@ Exterior
 
 # Characters
 
-# Character properties
+## Character properties
 
 # Props
 
-# Prop properties
+## Prop properties
